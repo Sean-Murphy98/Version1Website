@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" type="text/css" href="css/reset.css">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <title>Blogpage</title>
+</head>
+<body style="text-align: center; background-color: white; display: flex; flex-direction: column; align-items: center;">
+    <h1 id="title" style="color: blue; padding: 5px; border-radius: 2px; border: black solid 2px; text-align: center;">Welcome to the blog</h1>
+    <form id="userInfoForm">
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName" placeholder="John">
+        <label for="surname">Surname</label>
+        <input type="text" id="surname" placeholder="Smith">    
+        <label for="blogTitle">Blog Title</label>
+        <input type="text" id="blogTitle" placeholder="Everything Cats">
+        <label for="blogBody">Blog Body</label>
+        <textarea id="blogBody" name="blogBody"></textarea>
+        <input type="submit" name="submitForm" value="Submit">
+    </form>
+    <div id="blogContent"></div>
+</body>
+
+</html>
