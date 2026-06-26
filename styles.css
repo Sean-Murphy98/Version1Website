@@ -1,0 +1,63 @@
+#userInfoForm{
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 10px 50px;
+    display:flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    margin: 10px;
+}
+
+.blogSquare{
+    width: 100%;
+    padding: 15px;
+    align-items: flex-start;
+    background-color: #f6f6f6;
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    border-radius: 10px;
+    gap: 10px;
+    flex: 1;
+    float: left;
+    width: 90vw;
+}
+
+.blogTitleSquare{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    background-color: #e9e9e9;
+    width: 95%;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-block-start: 0.1em;
+    margin-block-end: 0.1em;
+}
+
+h3 {
+    font-size: 1.17em;
+    font-weight:bold;
+    margin-block-start: 0.05em;
+    margin-block-end: 0.05em;
+}
+
+h4 {
+    font-weight: bold;
+}
+
+#title{
+    margin: 0.67em;
+}
